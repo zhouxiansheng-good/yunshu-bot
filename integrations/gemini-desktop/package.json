@@ -1,0 +1,15 @@
+{
+  "name": "@yunshu/dsh-gemini-desktop",
+  "version": "1.0.0",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "description": "通过已登录的 Gemini Windows 桌面端咨询、生成图片和视频。",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "files": ["index.mjs", "bridge.py", "cordis.patch.yml", "README.md"]
+}

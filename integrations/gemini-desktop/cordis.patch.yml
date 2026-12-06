@@ -1,0 +1,4 @@
+- insert:
+    - id: yunshu-gemini-desktop
+      name: '@yunshu/dsh-gemini-desktop'
+      inject: [tools, yunshuControl]

@@ -1,0 +1,115 @@
+{
+  "name": "@yunshu/dsh-united",
+  "version": "0.2.1-preview.22.2",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "description": "云舒联合体任务台：看谁接了活、做到哪、交回什么、哪里坏了该谁修",
+  "author": "云舒",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-api-gateway"
+      ],
+      "platform": "web",
+      "external": [
+        "@deepseek-ai/dsh-api-gateway/client"
+      ]
+    }
+  },
+  "files": [
+    "index.mjs",
+    "coding-activity.mjs",
+    "bot-*.mjs",
+    "chat-plan.mjs",
+    "human-choice.mjs",
+    "creative-final-policy.mjs",
+    "narration-revision.mjs",
+    "narration-host.mjs",
+    "narration-sample-host.mjs",
+    "narration-manuscript-host.mjs",
+    "narration-manuscript-journal.mjs",
+    "narration-manuscript-proposal.mjs",
+    "narration-sample-journal.mjs",
+    "narration-listening-admission.mjs",
+    "narration-listening-observation.mjs",
+    "narration-impact-preview.mjs",
+    "final-quality-chat.mjs",
+    "session-tasks.mjs",
+    "ticket-preview.mjs",
+    "chat-media-route.mjs",
+    "ticket-media-artifact.mjs",
+    "ticket-media-player.mjs",
+    "role-receipt-journal.mjs",
+    "host-review-witness.mjs",
+    "pet-tasks.mjs",
+    "community-rules.mjs",
+    "external-outbox.mjs",
+    "external-outbox-host.mjs",
+    "external-outbox-ledger.mjs",
+    "upgrade-recovery.mjs",
+    "role-flow.mjs",
+    "role-lease.mjs",
+    "goal-admission.mjs",
+    "goal-contract.mjs",
+    "goal-host.mjs",
+    "goal-board-receipts.mjs",
+    "goal-budget-view.mjs",
+    "goal-decimal.mjs",
+    "goal-member-route.mjs",
+    "goal-creative-review.mjs",
+    "goal-frozen-registration.mjs",
+    "goal-supervisor.mjs",
+    "goal-ledger.mjs",
+    "goal-native.mjs",
+    "goal-followup.mjs",
+    "goal-business.mjs",
+    "goal-correction.mjs",
+    "goal-runner.mjs",
+    "goal-recurrence.mjs",
+    "project-root.mjs",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "task-engine"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "*",
+    "@deepseek-ai/dsh-home-paths": "*",
+    "@deepseek-ai/dsh-llm": "*",
+    "@deepseek-ai/dsh-typert-protocol": "*",
+    "zod": "^4.4.3"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-llm": {
+      "optional": true
+    },
+    "@deepseek-ai/cordis": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-home-paths": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-typert-protocol": {
+      "optional": true
+    },
+    "zod": {
+      "optional": true
+    }
+  },
+  "yunshuRelease": "r44.2"
+}
